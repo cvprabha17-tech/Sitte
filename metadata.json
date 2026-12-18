@@ -1,0 +1,6 @@
+{
+  "name": "FolioNote — Notes Management Workspace",
+  "description": "A responsive notes management application built with React, Vite, React Router, and Local Storage for creating, organizing, searching, and editing notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
